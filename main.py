@@ -17,6 +17,7 @@ LINE = (
 
 
 def main() -> None:
+    assert len(LINE) <= 180, len(LINE)
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     # No trailing newline: the gate counts characters, so write the line
